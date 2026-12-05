@@ -1,5 +1,7 @@
 # ERC-4337 AI Agent Wallet Guardrails (Reference Patterns)
 
+[![Tests status](https://github.com/fonecc/erc4337-agent-wallet-guardrails/actions/workflows/test.yml/badge.svg?branch=main&event=push)](https://github.com/fonecc/erc4337-agent-wallet-guardrails/actions/workflows/test.yml)
+
 Reference patterns and security checklist for giving autonomous AI agents bounded EVM payment permissions without handing over a master private key.
 
 [简体中文](README.zh-CN.md)

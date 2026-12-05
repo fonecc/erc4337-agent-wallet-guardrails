@@ -1,5 +1,7 @@
 # ERC-4337 AI 智能体钱包安全护栏（参考设计）
 
+[![Tests status](https://github.com/fonecc/erc4337-agent-wallet-guardrails/actions/workflows/test.yml/badge.svg?branch=main&event=push)](https://github.com/fonecc/erc4337-agent-wallet-guardrails/actions/workflows/test.yml)
+
 [English](README.md)
 
 本文提供参考设计和安全检查清单，帮助你在不交出主私钥的前提下，为自主 AI 智能体授予受限的 EVM 支付权限。
